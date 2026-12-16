@@ -14,6 +14,7 @@ The hooks require the GitHub CLI, the `gh-actions-lock` extension, network acces
 |  `actions-lock-fix`   | Fixes resolvable issues without interactive prompts |
 
 Both hooks run on every commit and let `gh actions-lock` find the workflows itself rather than passing staged filenames.
+Both fail if the lockfile exists but is not tracked or staged by Git.
 
 ## Usage
 
@@ -43,5 +44,4 @@ repos:
 > [!NOTE]
 > The fix hook can modify workflow files as well as `.github/workflows/actions.lock`.
 > Review and stage all changes, including any newly created lockfile, before committing again.
-> The hook fails if the lockfile exists but is not tracked or staged by Git.
 > Some findings may still require manual intervention.
