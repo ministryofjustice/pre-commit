@@ -7,3 +7,10 @@
 [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/ministryofjustice/pre-commit)
 
 This repository contains reusable pre-commit hooks and configurations.
+
+## Reusable Hooks
+
+|         Name          |                   Documentation                    |                                                                                                  Managed By                                                                                                   |
+| :-------------------: | :------------------------------------------------: | :-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
+| `actions-lock-verify` | See [actions-lock](./hooks/actions-lock/README.md) | [@ministryofjustice/developer-experience](https://github.com/orgs/ministryofjustice/teams/developer-experience) [@ministryofjustice/octo-appsec](https://github.com/orgs/ministryofjustice/teams/octo-appsec) |
+|  `actions-lock-fix`   | See [actions-lock](./hooks/actions-lock/README.md) | [@ministryofjustice/developer-experience](https://github.com/orgs/ministryofjustice/teams/developer-experience) [@ministryofjustice/octo-appsec](https://github.com/orgs/ministryofjustice/teams/octo-appsec) |
