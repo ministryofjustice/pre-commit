@@ -23,7 +23,7 @@ Add a hook to `.pre-commit-config.yaml`:
 ---
 repos:
   - repo: https://github.com/ministryofjustice/pre-commit
-    rev: <commit SHA>  # frozen: vx.x.x
+    rev: <commit SHA> # frozen: vx.x.x
     hooks:
       - id: actions-lock-verify
 ```
@@ -35,7 +35,7 @@ To fix resolvable issues instead of only verifying them, select the fix hook:
 ```yaml
 repos:
   - repo: https://github.com/ministryofjustice/pre-commit
-    rev: <commit SHA>  # frozen: vx.x.x
+    rev: <commit SHA> # frozen: vx.x.x
     hooks:
       - id: actions-lock-fix
 ```
