@@ -1,0 +1,7 @@
+---
+- id: actions-lock
+  name: Verify GitHub Actions lockfile
+  entry: gh actions-lock --verify
+  language: system
+  pass_filenames: false
+  always_run: true
