@@ -18,3 +18,9 @@ jobs:
       pull-requests: write
       statuses: write
     uses: ministryofjustice/actions/.github/workflows/super-linter.yml@2417be0c091cbedf0e4362b5dcef98e16a33e2b6 # v1.3.0
+    with:
+      # JSCPD validation is disabled as it's very noisy in this repository
+      super-linter-variables: |
+        {
+          "VALIDATE_JSCPD": false
+        }
