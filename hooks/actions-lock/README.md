@@ -43,4 +43,5 @@ repos:
 > [!NOTE]
 > The fix hook can modify workflow files as well as `.github/workflows/actions.lock`.
 > Review and stage all changes, including any newly created lockfile, before committing again.
+> The hook fails if the lockfile exists but is not tracked or staged by Git.
 > Some findings may still require manual intervention.
